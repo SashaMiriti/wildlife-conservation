@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Save Our Wildlife</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <header>
+    <h1>Save Our Wildlife</h1>
+  </header>
+
+  <main>
+    <section class="video-section">
+      <video 
+        id="wildlifeVideo" 
+        controls 
+        aria-label="Wildlife conservation promotional video"
+        poster="https://upload.wikimedia.org/wikipedia/commons/thumb/3/3f/Bialaruka.jpg/640px-Bialaruka.jpg">
+        <source src="https://www.w3schools.com/html/mov_bbb.mp4" type="video/mp4" />
+        <track kind="captions" label="English" srclang="en" />
+        Your browser does not support the video tag.
+      </video>
+
+      <p class="description">
+        Wildlife around the world is under threat due to habitat loss, 
+        climate change, and poaching. Join us in our mission to protect 
+        endangered species and preserve natural ecosystems for future 
+        generations. Every action counts — together, we can make a difference.
+      </p>
+
+      <button 
+        id="toggleBtn" 
+        onclick="toggleVideo()" 
+        aria-label="Toggle video playback">
+        Hide Video
+      </button>
+
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 Save Our Wildlife Conservation Organization</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
